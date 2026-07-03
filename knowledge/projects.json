@@ -1,0 +1,1533 @@
+{
+  "generatedAt": "2026-07-02",
+  "source": "GitHub API + per-repo README analysis (workflow) + milliondreams.vercel.app/projects",
+  "githubUser": "milliondreamsblog",
+  "counts": {
+    "categorizedRepos": 55,
+    "substantive": 43,
+    "live": 26,
+    "flagshipFromPortfolio": 10
+  },
+  "languageHistogram": {
+    "TypeScript": 26,
+    "JavaScript": 18,
+    "Astro": 1,
+    "TeX": 1,
+    "HTML": 3,
+    "Python": 3,
+    "Java": 2
+  },
+  "flagship": [
+    {
+      "name": "BuildInfra",
+      "tagline": "Construction Project Management Platform",
+      "description": "Internal operations platform for a $1B+ real-estate portfolio handling project tracking, approvals, payroll automation, and field workflows.",
+      "stack": [
+        "Next.js",
+        "Golang",
+        "TypeScript",
+        "React Native",
+        "AWS"
+      ],
+      "url": "https://app.buildenfra.in",
+      "metrics": "120+ active users, $1B+ portfolio managed, 700+ payroll PDFs/month"
+    },
+    {
+      "name": "Cadence",
+      "tagline": "Content Intelligence Engine",
+      "description": "Platform that ingests, analyzes, and orchestrates content workflows — turning unstructured inputs into structured, queryable insight.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "GenAI",
+        "Vercel"
+      ],
+      "url": "https://web-app-self-mu.vercel.app",
+      "metrics": "Live in production"
+    },
+    {
+      "name": "Bawarchie",
+      "tagline": "QR Restaurant Ordering System",
+      "description": "SaaS handling complete order lifecycle — menu discovery → UPI/card payment → kitchen dashboard — without requiring app downloads.",
+      "stack": [
+        "Next.js",
+        "PostgreSQL",
+        "Razorpay",
+        "TypeScript",
+        "Tailwind"
+      ],
+      "url": "https://www.bawarchie.com",
+      "metrics": "50+ restaurants, 40% faster turnover, 100% order accuracy. Source: https://github.com/milliondreamsblog/orderbyqr"
+    },
+    {
+      "name": "RoboRumble 3.0",
+      "tagline": "Kanpur's largest tech event platform",
+      "description": "Full competition platform featuring registration, in-app payments, live team lobbies, find-a-teammate, competition-specific rooms.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Real-time",
+        "Payments",
+        "Tailwind"
+      ],
+      "url": "https://roborumble.in",
+      "metrics": "30,000+ page visits, 1,000+ registrations, ₹100,000+ processed"
+    },
+    {
+      "name": "Talk2PDF",
+      "tagline": "Agentic Document Q&A",
+      "description": "RAG system with pluggable LLM and vector store backends enabling users to interrogate large PDFs with multi-step reasoning.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "FastAPI",
+        "OpenAI"
+      ],
+      "url": "https://github.com/milliondreamsblog/AskyourPDF",
+      "metrics": "500+ weekly users, 60% less dev effort, modular architecture"
+    },
+    {
+      "name": "EvolveSanga",
+      "tagline": "NGO Platform · Section 8 Nonprofit",
+      "description": "Production website for registered NGO handling donation flows, volunteer registration, cause campaigns with accessible, responsive design.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Vercel"
+      ],
+      "url": "https://evolve-sanga.vercel.app",
+      "metrics": "9+ page routes, 3 cause campaigns"
+    },
+    {
+      "name": "ResumeAI",
+      "tagline": "Intelligent Resume Optimizer · Next.js 15",
+      "description": "GenAI coach analyzing 50+ dimensions — skills gap, tone, ATS keyword density — against a live job description.",
+      "stack": [
+        "Next.js 15",
+        "TypeScript",
+        "GenAI",
+        "Framer Motion",
+        "Tailwind"
+      ],
+      "url": "https://resume-ai-sigma-lime.vercel.app",
+      "metrics": "98% parser accuracy, 40% faster LLM responses, handles files up to 10MB. Source: https://github.com/milliondreamsblog/Resume_AI"
+    },
+    {
+      "name": "RBAC Auth",
+      "tagline": "Role-based access control",
+      "description": "Role-based access control authentication system.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Mongoose"
+      ],
+      "url": "https://github.com/milliondreamsblog/RBAC_Authentication",
+      "metrics": ""
+    },
+    {
+      "name": "EHM Platform",
+      "tagline": "ESG SaaS · ClimAgro Analytics",
+      "description": "ESG SaaS platform for ClimAgro analytics.",
+      "stack": [
+        "Next.js",
+        "Spring Boot",
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "url": "https://ehm-pi.vercel.app",
+      "metrics": ""
+    },
+    {
+      "name": "Misinformation Agent",
+      "tagline": "Agentic NLP · MANIT Bhopal Research",
+      "description": "Agentic NLP research project (MANIT Bhopal) for misinformation detection.",
+      "stack": [
+        "Python",
+        "Transformers",
+        "PyTorch",
+        "Transfer Learning"
+      ],
+      "url": "https://github.com/milliondreamsblog/misinformation_agent",
+      "metrics": ""
+    }
+  ],
+  "repositories": [
+    {
+      "name": "ContentGenerationAI",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "Next.js",
+        "Playwright",
+        "Neon Postgres",
+        "Claude/LLM"
+      ],
+      "oneLiner": "Voice-mining content engine that learns a person's writing style from their public corpus and drafts new posts with strict anti-fabrication grounding + a Next.js review console.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "BrandVoiceAgent",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "TypeScript",
+        "Next.js 15",
+        "Anthropic Claude",
+        "Vercel Blob",
+        "TanStack Table"
+      ],
+      "oneLiner": "AI-powered brand-voice critic that scores social drafts against a 19-rule voice system, with a training game, approved-content library, and review queue.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Elvyn-Chess",
+      "category": "fullstack-saas",
+      "domain": "education",
+      "stack": [
+        "TypeScript",
+        "Turborepo",
+        "Next.js 16",
+        "tRPC",
+        "Expo",
+        "Supabase",
+        "Drizzle ORM"
+      ],
+      "oneLiner": "Chess coaching SaaS with web + mobile clients for students, coaches, and admins to manage classes and schedules on a shared Supabase/tRPC backend.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "gangatiramV2",
+      "category": "web-app",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "TypeScript",
+        "React 18",
+        "Vite",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "oneLiner": "Digital heritage platform documenting the Ganges River's 2,525 km journey through 75 sacred sites, with an interactive map and cultural archives.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "GangaTirtham",
+      "category": "web-app",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "TypeScript",
+        "Next.js 15",
+        "Tailwind CSS v4",
+        "Sanity CMS",
+        "Neon",
+        "Razorpay"
+      ],
+      "oneLiner": "Premium digital cultural archive centred on the river Ganga, built on Next.js + Sanity with strict design/performance standards and a planned donation store.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "ProjectManger",
+      "category": "fullstack-saas",
+      "domain": "productivity",
+      "stack": [
+        "JavaScript",
+        "React 19",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "D3.js",
+        "Pusher",
+        "Turborepo"
+      ],
+      "oneLiner": "Production-grade MERN project management platform for multi-team enterprises with RBAC, audit logging, real-time notifications, and D3 dependency visualizations.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "milliondreams",
+      "category": "web-app",
+      "domain": "portfolio",
+      "stack": [
+        "Next.js 15",
+        "TypeScript",
+        "Framer Motion",
+        "Tailwind CSS"
+      ],
+      "oneLiner": "Premium personal portfolio site with a terminal-style 'Agent Mode', lofi player, and neural-network simulation.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "CMO_agent",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "Node.js",
+        "JavaScript",
+        "Claude AI",
+        "Next.js"
+      ],
+      "oneLiner": "AI weekly content-intelligence agent that finds top X/Twitter posts, analyzes why they resonate, and generates on-brand post ideas and briefs.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Bawarchi",
+      "category": "fullstack-saas",
+      "domain": "ecommerce",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "MongoDB Atlas Vector Search",
+        "Gemini embeddings",
+        "Razorpay"
+      ],
+      "oneLiner": "Privacy-preserving multi-tenant restaurant ordering platform using portable taste vectors and RAG for cross-restaurant conversational AI recommendations.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Aksmap",
+      "category": "ai-agent",
+      "domain": "productivity",
+      "stack": [
+        "TypeScript",
+        "Node.js 20+",
+        "pnpm",
+        "Turborepo"
+      ],
+      "oneLiner": "Personal job-search automation system built as a monorepo with shared libraries and deployable apps.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Live_Ecom",
+      "category": "web-app",
+      "domain": "ecommerce",
+      "stack": [
+        "React",
+        "Vite",
+        "Socket.IO",
+        "WebRTC",
+        "Express"
+      ],
+      "oneLiner": "Live-streaming commerce platform where hosts broadcast product streams and viewers chat, react, vote in polls, and get real-time coupons.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "SignDoc",
+      "category": "config-misc",
+      "domain": "legal-tech",
+      "stack": [],
+      "oneLiner": "Empty placeholder repo intended for a digital-signature (e-sign) micro-SaaS; no code committed yet.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "NextEHM",
+      "category": "fullstack-saas",
+      "domain": "content/AI",
+      "stack": [
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js"
+      ],
+      "oneLiner": "Next.js full-stack rebuild of the EHM (blog/content management) platform, mid-migration from an older backend/frontend structure.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Kirtanam",
+      "category": "fullstack-saas",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS v4",
+        "TanStack Query",
+        "Capacitor",
+        "YouTube Data API"
+      ],
+      "oneLiner": "YouTube-style personalized video lecture platform for monastic/ashram communities with admin controls, attendance tracking and analytics, deployed on web and Android.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "EHM_FT",
+      "category": "fullstack-saas",
+      "domain": "content/AI",
+      "stack": [
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "CSS",
+        "HTML"
+      ],
+      "oneLiner": "Full-stack EHM application with separate backend/frontend and heavy knowledge-transfer documentation, an earlier iteration of the EHM content platform.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Contract-Risk.ai",
+      "category": "ai-agent",
+      "domain": "legal-tech",
+      "stack": [
+        "Next.js 15",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Google Gemini 2.0 Flash",
+        "ChromaDB",
+        "SQLite",
+        "Tesseract.js",
+        "shadcn/ui"
+      ],
+      "oneLiner": "AI contract-analysis platform (AndhaKanoon) that detects predatory clauses in Indian freelance contracts against the Indian Contract Act and generates a 0-100 risk score.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "PortfolioV2",
+      "category": "web-app",
+      "domain": "portfolio",
+      "stack": [
+        "Astro 5",
+        "TypeScript",
+        "Cloudflare Workers",
+        "Cloudflare D1",
+        "Tailwind CSS v4",
+        "GSAP",
+        "pnpm"
+      ],
+      "oneLiner": "Personal portfolio site for Akshat Darshi with 8 case studies, a DB-backed visitor card system and animated scenes, deployed on Cloudflare edge.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Engram-s-N-gram",
+      "category": "ml-research",
+      "domain": "ml-research",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "TeX",
+        "NumPy",
+        "Transformers",
+        "SymPy"
+      ],
+      "oneLiner": "Research project (Engram) exploring conditional memory via modernized N-gram embeddings and MoE for efficient LLM knowledge lookup, with a paper and executable demos.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "EvolveSanga",
+      "category": "web-app",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Vercel"
+      ],
+      "oneLiner": "A Next.js/TypeScript community-oriented web app (deployed on Vercel).",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Planny",
+      "category": "fullstack-saas",
+      "domain": "productivity",
+      "stack": [
+        "React Native",
+        "Expo",
+        "NestJS/Express",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Supabase",
+        "Redis"
+      ],
+      "oneLiner": "Monorepo RFI (Request for Inspection) platform with an Expo mobile app and Node/Prisma backend for construction inspection workflows.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Resume_AI",
+      "category": "ai-agent",
+      "domain": "productivity",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Hugging Face",
+        "Vercel"
+      ],
+      "oneLiner": "AI assistant that analyzes resumes against job descriptions and generates personalized interview questions and prep insights.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Roborumble3.0",
+      "category": "web-app",
+      "domain": "robotics",
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Sass",
+        "Vercel"
+      ],
+      "oneLiner": "Event website for a robotics and tech competition (combat, line-follower, drone, e-sports) with a cyberpunk UI, registration and scheduling.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Tasky",
+      "category": "fullstack-saas",
+      "domain": "productivity",
+      "stack": [
+        "React",
+        "Vite",
+        "TanStack Query",
+        "NestJS",
+        "MongoDB",
+        "JWT"
+      ],
+      "oneLiner": "Full-stack Kanban task management portal with drag-and-drop, filtering, and role-based access (user/admin).",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "BST_Visualiser",
+      "category": "web-app",
+      "domain": "education",
+      "stack": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Vercel"
+      ],
+      "oneLiner": "Interactive Binary Search Tree visualizer for learning data structures and algorithms.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Climagro",
+      "category": "web-app",
+      "domain": "climate",
+      "stack": [
+        "HTML",
+        "PHP",
+        "JavaScript",
+        "CSS",
+        "Docker"
+      ],
+      "oneLiner": "Climate/agri-tech web app (ClimAgro) with Render/Vercel/Docker deploy configs.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Akshat_Darshi_CSEAI26",
+      "category": "web-app",
+      "domain": "portfolio",
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS"
+      ],
+      "oneLiner": "Personal student portfolio/site built on a React + Vite starter, deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Climatix",
+      "category": "web-app",
+      "domain": "climate",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Gemini API"
+      ],
+      "oneLiner": "AI-powered climate landing page scaffolded from Google AI Studio with Gemini integration.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "QuickPay",
+      "category": "web-app",
+      "domain": "fintech",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "React",
+        "Docker"
+      ],
+      "oneLiner": "Full-stack PayTM-style payments/wallet clone with separate backend and frontend.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "WhatsApp_review_System",
+      "category": "fullstack-saas",
+      "domain": "productivity",
+      "stack": [
+        "FastAPI",
+        "Python",
+        "Twilio",
+        "Supabase",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "oneLiner": "WhatsApp bot that collects product reviews via Twilio and displays them in a React dashboard.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Uni_expense",
+      "category": "web-app",
+      "domain": "fintech",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Gemini API"
+      ],
+      "oneLiner": "AI-powered university expense manager built with React + Gemini, deployed on Google AI Studio.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "AskyourPDF",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "Vector DB",
+        "OCR"
+      ],
+      "oneLiner": "FastAPI RAG service to upload PDFs and ask questions over them via semantic search + LLM.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "misinformation_agent",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "Python",
+        "Google ADK"
+      ],
+      "oneLiner": "Educational demo of a sequential multi-agent lead-qualification pipeline using Google's Agent Development Kit.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "LeadFlow-AI",
+      "category": "config-misc",
+      "domain": "misc",
+      "stack": [],
+      "oneLiner": "Empty placeholder repository with no code or README.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "PujaPath-Backend",
+      "category": "backend-api",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "Node.js",
+        "JavaScript",
+        "MongoDB",
+        "JWT",
+        "Razorpay"
+      ],
+      "oneLiner": "Node.js/MongoDB backend for the PujaPath puja e-commerce platform with JWT auth and Razorpay payments.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "PujaPath_Ecom",
+      "category": "web-app",
+      "domain": "ecommerce",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Vercel"
+      ],
+      "oneLiner": "React + TypeScript e-commerce storefront for PujaPath, deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "NextJS_FullStackAPP",
+      "category": "learning",
+      "domain": "devtools",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma"
+      ],
+      "oneLiner": "A create-next-app full-stack boilerplate/scaffold with Prisma, used for learning Next.js App Router.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "neuAnchor",
+      "category": "web-app",
+      "domain": "education",
+      "stack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Leaflet",
+        "AI chatbot"
+      ],
+      "oneLiner": "Marketing/consultancy website for an education-and-career brand (academies, courses, news) with maps and an embedded AI chatbot.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Gifts_E-Commerce",
+      "category": "web-app",
+      "domain": "ecommerce",
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript"
+      ],
+      "oneLiner": "A gifts e-commerce storefront web app built with React + Vite, deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "EHM",
+      "category": "web-app",
+      "domain": "climate",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "oneLiner": "Corporate/marketing website for ClimAgro (EHM), a climate/agri-environment company, built in Next.js and deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "emailBroadcaster",
+      "category": "web-app",
+      "domain": "productivity",
+      "stack": [
+        "TypeScript",
+        "React",
+        "HTML/CSS",
+        "Node backend"
+      ],
+      "oneLiner": "A full-stack email broadcasting/bulk-mail tool with a frontend and a dedicated email_broadcaster backend.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "websiteVIsitorDashboard",
+      "category": "web-app",
+      "domain": "analytics",
+      "stack": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "oneLiner": "An early-stage website visitor analytics dashboard; single-commit scaffold with no description.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "Ecommerce_backend",
+      "category": "backend-api",
+      "domain": "ecommerce",
+      "stack": [
+        "Java"
+      ],
+      "oneLiner": "Java backend service for an e-commerce application (no README/docs, single commit).",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "Zerodha_cal",
+      "category": "web-app",
+      "domain": "fintech",
+      "stack": [
+        "HTML",
+        "Vercel"
+      ],
+      "oneLiner": "Static single-page Zerodha-style brokerage/trade calculator deployed on Vercel.",
+      "substantive": false,
+      "status": "live"
+    },
+    {
+      "name": "Bhakti_sastri",
+      "category": "web-app",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript"
+      ],
+      "oneLiner": "React + Vite web app for the Bhakti Sastri spiritual/education course, deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "schedule",
+      "category": "web-app",
+      "domain": "productivity",
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS"
+      ],
+      "oneLiner": "Early-stage React + Vite scheduling app on the default Vite template (single commit).",
+      "substantive": false,
+      "status": "live"
+    },
+    {
+      "name": "FOSSHACK",
+      "category": "hackathon",
+      "domain": "content/AI",
+      "stack": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "oneLiner": "FOSSHACK submission: aibotchat, a plug-in AI chat UI component library for React/Next.js supporting OpenAI, Gemini, Cohere and LangGraph backends.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "pack-lib",
+      "category": "library-tool",
+      "domain": "devtools",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Rollup"
+      ],
+      "oneLiner": "TypeScript library scaffold bundled with Rollup and packaged for npm (no README/docs).",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "akshattoast",
+      "category": "library-tool",
+      "domain": "devtools",
+      "stack": [
+        "TypeScript",
+        "React",
+        "CSS",
+        "Rollup",
+        "npm"
+      ],
+      "oneLiner": "Customizable React toast-notification component library (published to npm as react-toast-popup) with positions, animations, and variants.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "RoboRumble2.0",
+      "category": "web-app",
+      "domain": "robotics",
+      "stack": [
+        "Vue.js",
+        "Vite",
+        "Tailwind CSS",
+        "JavaScript",
+        "Vercel"
+      ],
+      "oneLiner": "Deployed Vue + Vite web app (robotics event / robo-combat themed) styled with Tailwind CSS.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "UIETZILLA",
+      "category": "web-app",
+      "domain": "education",
+      "stack": [
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Vercel"
+      ],
+      "oneLiner": "Student event management system for a college (UIET), a full-stack JS web app deployed on Vercel.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "Sarang",
+      "category": "backend-api",
+      "domain": "content/AI",
+      "stack": [
+        "Node.js",
+        "Express.js",
+        "JavaScript"
+      ],
+      "oneLiner": "Minimal Express REST API exposing a /api/posts endpoint that returns hardcoded social-media post engagement stats.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "midassafe",
+      "category": "web-app",
+      "domain": "fintech",
+      "stack": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS",
+        "Vercel"
+      ],
+      "oneLiner": "Vercel-deployed JavaScript web app (wealth/savings themed 'Midas Safe'); README did not decode and live URL currently 404s.",
+      "substantive": true,
+      "status": "live"
+    },
+    {
+      "name": "RBAC_Authentication",
+      "category": "backend-api",
+      "domain": "devtools",
+      "stack": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Mongoose",
+        "JavaScript"
+      ],
+      "oneLiner": "Role-based authentication system built with Node/Express/MongoDB handling registration, login, and session management.",
+      "substantive": true,
+      "status": "repo-only"
+    },
+    {
+      "name": "leetcodedaily",
+      "category": "learning",
+      "domain": "education",
+      "stack": [
+        "Java"
+      ],
+      "oneLiner": "Archive of DSA/LeetCode practice solutions organized by problem and topic.",
+      "substantive": false,
+      "status": "repo-only"
+    },
+    {
+      "name": "CodesAi",
+      "category": "learning",
+      "domain": "misc",
+      "stack": [
+        "Python"
+      ],
+      "oneLiner": "Minimal early-stage Python scripts (calculator-like utilities), no README or clear purpose.",
+      "substantive": false,
+      "status": "repo-only"
+    }
+  ],
+  "localProjects": [
+    {
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "TypeScript",
+        "Playwright",
+        "Anthropic Claude SDK",
+        "Next.js 15",
+        "React 19",
+        "Drizzle ORM",
+        "Neon Postgres",
+        "Tailwind CSS v4",
+        "Zod",
+        "tsx"
+      ],
+      "name": "ContentGenerationAI (PersonaVoiceAgent)",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "ContentGenerationAI",
+      "oneLiner": "A grounded, voice-matched content-generation system that scrapes a person's own public corpus with Playwright, learns their voice, and drafts new social posts in that voice under a hard anti-fabrication rule (every claim must trace to verbatim source), with a Next.js/Neon review console for approving drafts and feeding back taste.",
+      "status": "more-advanced-locally",
+      "localDelta": "HEAD is level with origin/main, but the working tree has untracked, uncommitted files not on GitHub: new multi-persona ingest scripts (src/ingest-linkedin-company-hobbes.ts, src/ingest-web-hobbes.ts, src/ingest-x-chirag.ts) plus image.png — in-progress work extending the engine to additional subjects (hobbes, chirag) per MULTI-PERSONA-SCALING-PLAN.md.",
+      "substantive": true,
+      "evidence": "Directory holds a single subproject PersonaVoiceAgent whose git remote is github.com/milliondreamsblog/ContentGenerationAI.git (the parent 'AI Agents' folder's git remote is unrelated BST_Visualiser). README.md titled 'ContentGenerationAI' describes three packages: src/ (Playwright scraper -> SourceDoc JSONL), engine/ (Anthropic SDK mined-mode ingest->rank->draft->critics pipeline, package name persona-voice-engine), review-app/ (Next.js 15 + React 19 + Drizzle + Neon review console). Root package.json name 'persona-voice-agent-scraper' (playwright, cheerio, zod). Recent commits are review-app console updates; git status shows untracked multi-persona ingest scripts. Extensive planning/audit docs present (AUDIT.md, CONTEXT.md, MULTI-PERSONA-SCALING-PLAN.md, HOOK-CRITIC-SPEC.md)."
+    },
+    {
+      "category": "monorepo",
+      "domain": "productivity/job-search",
+      "stack": [
+        "TypeScript",
+        "Turborepo",
+        "pnpm",
+        "Next.js 15",
+        "React 19",
+        "Drizzle ORM",
+        "Postgres/Supabase",
+        "Inngest",
+        "Express",
+        "Vercel AI SDK (Google/OpenAI)",
+        "Resend",
+        "Tailwind CSS",
+        "Cheerio"
+      ],
+      "oneLiner": "A personal job-search automation monorepo (\"job-hunter\") that scrapes company/job leads (YC, RSS, careers pages), scores them against a typed candidate-fit config, LLM-drafts personalized cold outreach, and sends daily emails via Resend with a Next.js review dashboard and Inngest worker orchestration.",
+      "name": "Aksmap",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Aksmap",
+      "status": "synced",
+      "localDelta": "Working tree is clean (no uncommitted changes). Recent local commits implement the LLM-based cold-outreach generation + daily delivery pipeline and Outreach dashboard page — features that the ARCHITECTURE roadmap listed as \"next/optional/planned\" (prompt 7), so local reflects work beyond the documented plan but appears committed to the tracked branch.",
+      "substantive": true,
+      "evidence": "Root package.json name \"job-hunter\" (private pnpm/Turbo monorepo); README title \"job-hunter — Personal job-search automation system\"; git remote origin https://github.com/milliondreamsblog/Aksmap.git matches the \"Aksmap\" hint; docs/ARCHITECTURE.md describes an 8-prompt build (\"strategy-as-code\" ICP, scrapers, enrichment/scoring, Inngest workers, Next.js dashboard, Resend send); apps/ = dashboard (Next 15, drizzle, resend, tailwind), workers (Inngest+Express); packages/ = db, enrichment, icp, llm (@ai-sdk/google + ai), scrapers (yc/rss/careers); recent commits: \"feat: include resume + portfolio links in every outreach email\", \"feat: implement automated LLM-based cold outreach email generation and daily delivery pipeline\", dashboard Outreach page commits."
+    },
+    {
+      "name": "Ashram-Connect",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Kirtanam",
+      "category": "web-app",
+      "domain": "spirituality/bhakti",
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Supabase",
+        "TanStack Query",
+        "Tailwind CSS 4",
+        "Capacitor (Android)",
+        "Recharts",
+        "Vercel"
+      ],
+      "oneLiner": "A personalized YouTube-style lecture streaming app for monastic/ashram communities (branded \"Kirtanam\"), built with Next.js 16 + Supabase and wrapped as an Android app via Capacitor.",
+      "status": "synced",
+      "localDelta": "Working tree clean; local tracks origin/Kirtanam with recent commits (OAuth debug alert, Navbar/video-flow refactor). No uncommitted work or extra apps beyond the GitHub repo.",
+      "substantive": true,
+      "evidence": "package.json name \"yt-lectures-app\" (Next 16.2.1, React 19, @supabase/supabase-js, @capacitor/* Android, @tanstack/react-query, recharts, xlsx); README title \"Ashram-Connect\" — \"personalized YouTube-style lecture app for monastic communities\", live at kirtanam.vercel.app; git remote origin = github.com/milliondreamsblog/Kirtanam.git; dirs src/{app,components,hooks,lib}, android/, supabase/migrations, scripts/, docs/; capacitor.config.ts + vercel.json; clean git status; recent commits d579adc/9ee7837."
+    },
+    {
+      "category": "monorepo",
+      "domain": "ecommerce/restaurant-tech",
+      "stack": [
+        "Turborepo",
+        "pnpm",
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Expo / React Native",
+        "MongoDB (Mongoose)",
+        "NextAuth v5",
+        "Razorpay",
+        "OpenAI"
+      ],
+      "oneLiner": "Bawarchie is a QR-code-based restaurant food-ordering system: customers scan a table QR to browse the menu, add to cart, pay via Razorpay, and use an AI chat assistant, with an admin dashboard for items/menu/tables/orders.",
+      "name": "Bawarchie (orderbyqr)",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Bawarchi",
+      "status": "synced",
+      "localDelta": "Local branch 'main' tracks staging/main (milliondreamsblog/Bawarchi) with only report.md modified in the working tree; no unpushed commits. Real project lives in the nested orderbyqr/ subdir; the outer bawarchie/ is a separate empty git repo (branch master, zero commits) acting only as a wrapper.",
+      "substantive": true,
+      "evidence": "orderbyqr/package.json name \"bawarchie\" (turbo monorepo, pnpm@10); pnpm-workspace + turbo.json; apps/ = web (@bawarchie/web Next.js 16 + mongoose + next-auth v5 + razorpay + openai), customer & restaurant (@bawarchie/customer, @bawarchie/restaurant Expo/expo-router RN apps); packages/ = types, tsconfig. QUICKSTART.md describes QR ordering flow, Razorpay test cards, AI chat, admin dashboard. Git remotes: prod=ad1tyayadav/orderbyqr, staging=milliondreamsblog/Bawarchi; recent commits e1377c2 v1, 'ui improved', 'push for deploy'."
+    },
+    {
+      "category": "ai-agent",
+      "domain": "content/AI marketing",
+      "evidence": "package.json name \"bricx-content-agent\" desc \"Weekly AI agent for Bricx Labs: finds top X content, analyzes why it worked, ideates on-brand posts, packages an executable brief\"; README title \"CMO Agent — Weekly Content Intelligence\" (Founder's Office take-home for Bricx Labs); git remote origin=github.com/milliondreamsblog/CMO_agent.git; src/core (filter/rank/score), src/providers (apify/sample), scripts (analyze/scrape/brief/build-dashboard); web-app/ is Next.js 14 (bricx-content-engine-web); Assignment PDFs present; last commits chore/ci for Vercel deploy + weekly brief via Gemini/OpenAI.",
+      "githubRepo": "CMO_agent",
+      "name": "BricsLab (CMO Agent / bricx-content-agent)",
+      "readable": true,
+      "onGithub": true,
+      "stack": [
+        "Node.js (ESM)",
+        "@anthropic-ai/sdk (Claude)",
+        "Gemini/OpenAI providers",
+        "Apify scraping",
+        "js-yaml",
+        "Next.js 14",
+        "React 18",
+        "Vercel"
+      ],
+      "oneLiner": "A weekly content-intelligence AI agent (Bricx Labs Founder's Office take-home) that scrapes top X posts in a niche, scores engagement relative to each author's baseline, explains why posts worked, ideates on-brand content, and packages an executable weekly brief — with a Next.js dashboard web-app.",
+      "status": "synced",
+      "localDelta": "Local is essentially in sync with CMO_agent; only trivial uncommitted changes (modified web-app/.gitignore and untracked .claude/settings.json). Local also keeps gitignored private assignment PDFs and a Loom script that stay untracked.",
+      "substantive": true
+    },
+    {
+      "name": "bricx (tone-app / BrandVoiceAgent)",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "BrandVoiceAgent",
+      "category": "ai-agent",
+      "domain": "content/AI",
+      "stack": [
+        "Next.js 15 (App Router)",
+        "TypeScript",
+        "React 19",
+        "Anthropic Claude SDK (claude-opus-4-8)",
+        "Drizzle ORM",
+        "Neon Postgres",
+        "Vercel Blob / AWS S3 (R2)",
+        "TanStack Table",
+        "tsx"
+      ],
+      "oneLiner": "An AI brand-voice critic and taste-training web app for Bricx Labs that judges social/LinkedIn drafts against a 19-rule voice system, generates in-voice rewrites, and runs a before/after training game, an approved-post library, a review queue, plus ideation and competitor-analysis pipelines.",
+      "status": "more-advanced-locally",
+      "localDelta": "The outer bricx/ workspace wraps the committed tone-app (BrandVoiceAgent) repo plus substantial non-repo assets: US-Design-Agencies-Leads.csv, Siddharth's posts source corpus (.docx), tone-agent/ voice-critic spec + examples.json, design samples, Weekyhits screenshots, HANDOFF.md build notes. tone-app itself is committed/synced to its remote; the outer folder additionally carries these local-only artifacts.",
+      "substantive": true,
+      "evidence": "tone-app/package.json name 'bricx-tone' with @anthropic-ai/sdk, drizzle-orm, @neondatabase/serverless, next ^15, react 19; README title 'BrandVoiceAgent' (19-rule voice critic); app/ routes critique/game/library/review/train/write/ideas/competitors; lib/ voiceCritic.ts, generateRewrites.ts, retrieve.ts, pillars.ts. tone-app git remote=github.com/milliondreamsblog/BrandVoiceAgent.git; recent commits include 'feat(competitors): page with ranked post grid' and 'feat(ideas): ideation Phase 1'. NOTE: the outer bricx/ .git remote is BST_Visualiser (wrong/leftover — its commits are all BST-visualiser). HANDOFF.md: deployed to tone-app-phi.vercel.app, blocked on Anthropic credits."
+    },
+    {
+      "name": "chess",
+      "readable": true,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "web-app",
+      "domain": "chess/games",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "ws (WebSocket)"
+      ],
+      "oneLiner": "An early-stage scaffold for a real-time chess app: an empty frontend folder plus a backend1 TypeScript WebSocket server that is still just the boilerplate ws echo server on port 8080.",
+      "status": "local-only",
+      "localDelta": "Only the local dir exists; no dedicated git repo. Contains empty frontend/ and backend1/ with a 13-line WebSocketServer boilerplate (index.ts) — no chess logic, matchmaking, or game state yet.",
+      "substantive": false,
+      "evidence": "backend1/package.json name \"backend1\" with deps ws + @types/ws + typescript, type:module; backend1/src/index.ts is the stock ws WebSocketServer echo example; frontend/ is empty. git rev-parse toplevel is the parent 'cohort assigment' repo whose origin is milliondreamsblog/BST_Visualiser.git — chess is untracked (?? ../chess/ in git status), so no chess remote. Commit log shown belongs to BST_Visualiser, not this dir."
+    },
+    {
+      "name": "content-engine (Cadence marketing site)",
+      "readable": true,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "web-app",
+      "domain": "content/AI marketing",
+      "stack": [
+        "Astro",
+        "TypeScript",
+        "Cloudflare Pages"
+      ],
+      "oneLiner": "Astro + TypeScript static marketing/SEO site (\"Cadence\") for a content-intelligence engine, targeted at Cloudflare Pages with a single server endpoint (/api/waitlist) for waitlist signups.",
+      "status": "local-only",
+      "localDelta": "Untracked directory living inside an unrelated parent git repo (remote is BST_Visualiser.git). Contains a built Astro site: src/pages/index.astro, Layout.astro, global.css, api/waitlist.ts, plus dist/ build output and .wrangler config. Not committed anywhere; no dedicated remote.",
+      "substantive": true,
+      "evidence": "package.json name \"cadence-marketing\" (deps: astro ^4.16.18, @astrojs/cloudflare); README title \"Cadence — Marketing Site\" describing SEO surface for a content-intelligence engine on Cloudflare Pages; src/ has index.astro + Layout + api/waitlist; git remote origin = milliondreamsblog/BST_Visualiser.git (unrelated parent repo), dir shows as untracked (?? ./) in git status."
+    },
+    {
+      "name": "DrawSlate",
+      "readable": false,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "config-misc",
+      "domain": "misc",
+      "stack": [],
+      "oneLiner": "An empty placeholder directory with no files, no package.json, no README, and no git repository of its own.",
+      "status": "local-only",
+      "localDelta": "Directory is empty (only . and ..); no code or config present.",
+      "substantive": false,
+      "evidence": "ls -la shows only . and .. entries. No package.json/README. No .git in the folder; git rev-parse --show-toplevel resolves to the parent 'cohort assigment' repo, and the BST_Visualiser remote belongs to that parent, not DrawSlate."
+    },
+    {
+      "name": "Elvyn Chess",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Elvyn-Chess",
+      "category": "fullstack-saas",
+      "domain": "education/chess-coaching",
+      "stack": [
+        "Turborepo",
+        "pnpm workspaces",
+        "Next.js 16",
+        "React 19",
+        "Expo SDK 52",
+        "React Native",
+        "NativeWind",
+        "Tailwind CSS",
+        "tRPC",
+        "React Query",
+        "Supabase (Postgres/Auth/Realtime/RLS)",
+        "Drizzle ORM",
+        "Zod",
+        "TypeScript"
+      ],
+      "oneLiner": "A Turborepo monorepo for the Elvyn Team chess-coaching platform, sharing domain logic across a Next.js web portal and an Expo mobile app, backed by Supabase with multi-role (student/coach/admin) auth, RLS, a shared calendar/agenda feature, and a \"My Course\" materials/assignments feature.",
+      "status": "more-advanced-locally",
+      "localDelta": "Local main is 4 commits ahead of origin/main (unpushed): ships the \"My Course\" feature (web + mobile — materials, notes, assignments, notification icons), removes its feature flag, calendar week-strip fix, and regenerated Supabase types. Also untracked working files (screenshots: amboras-draft-filled.png, gmail-state.png, .playwright-mcp/).",
+      "substantive": true,
+      "evidence": "package.json name \"elvyn\" desc \"Elvyn Team — chess coaching platform (web + mobile monorepo)\"; README title \"Elvyn — chess coaching platform\"; monorepo shape apps/{web,mobile} + packages/{api,db,features,supabase,ui,validators,config} (all @elvyn/* scoped); git remote https://github.com/milliondreamsblog/Elvyn-Chess.git; git rev-list origin/main..main = 4; recent commits: \"feat: ship My Course — remove the course feature flag\", \"feat(mobile): student My Course screen\", \"feat(mobile): notification icons for assignment types\"."
+    },
+    {
+      "name": "Engram",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Engram-s-N-gram",
+      "category": "ml-research",
+      "domain": "ML research / LLM architecture",
+      "stack": [
+        "Python",
+        "PyTorch (research code)",
+        "LaTeX",
+        "Matplotlib"
+      ],
+      "oneLiner": "Official research implementation for the paper \"Conditional Memory via Scalable Lookup,\" introducing Engram — a module that modernizes classic N-gram embeddings for O(1) knowledge lookup as a sparsity axis complementary to Mixture-of-Experts in LLMs.",
+      "status": "synced",
+      "localDelta": "Only a single uncommitted change to .qwen/settings.json (editor config); all code, experiments, paper, and PDF are committed and match the GitHub repo. Effectively synced.",
+      "substantive": true,
+      "evidence": "git remote = https://github.com/milliondreamsblog/Engram-s-N-gram.git; README title cites the paper \"Conditional Memory via Scalable Lookup: A New Axis of Sparsity for LLMs\" (DeepSeek-style layout); files: engram_demo_v1.py, Engram_paper.pdf, experiments/ (exp1_ngram_density.py, exp2_gating_viz.py, exp3_hash_collision.py, exp4_tokenizer.py), data/ (code_500.json, wiki_500.json), paper/ (draft.tex, references.bib, overleaf_upload), drawio/Engram.drawio, results/{figures,tables}; no package.json/requirements.txt in root; last commit \"Initial commit: Engram project setup\" plus merged PR #1 with Chinese-language commits (external contributor study8677)."
+    },
+    {
+      "name": "Exelidraw",
+      "readable": true,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "config-misc",
+      "domain": "devtools",
+      "stack": [
+        "Turborepo",
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "pnpm workspaces"
+      ],
+      "oneLiner": "An unmodified create-turbo starter monorepo (two Next.js 16 apps + shared UI/config packages) in a folder named \"Exelidraw\", apparently the untouched scaffold for an intended Excalidraw-style app, with no feature code written yet.",
+      "status": "local-only",
+      "localDelta": "Only the default Turborepo boilerplate: web/docs Next.js apps with stock starter page.tsx, stub @repo/ui, and default README. No drawing/canvas or any custom logic. The folder is untracked in the enclosing git repo.",
+      "substantive": false,
+      "evidence": "Root package.json + turbo.json + pnpm-workspace.yaml; apps/web/package.json (next 16.1.0, react 19.2.0); apps/web/app/page.tsx is verbatim create-turbo starter; README titled \"Turborepo starter\"; grep for BST/canvas/visualiz found nothing. git rev-parse toplevel = \".../cohort assigment\" with remote BST_Visualiser.git, but this folder shows as untracked (?? ./) and the BST commits touch a sibling Assignment/ dir, not this scaffold."
+    },
+    {
+      "name": "Fork_gangatirtham (Ganga-tiram)",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "brajkumardas/Ganga-tiram (external upstream, not user's)",
+      "category": "fork",
+      "domain": "spirituality/heritage",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite 6",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "@google/genai (Gemini)",
+        "Express",
+        "AI Studio"
+      ],
+      "oneLiner": "A React/Vite single-page \"Mother Ganga Heritage\" storytelling site (an AI Studio scaffold) presenting sacred places along the river Ganga plus a printed book \"Ganga Tiram\" (cover/inside PDFs + QR), with a searchable \"Show All Places\" view and Gemini AI integration.",
+      "status": "synced",
+      "localDelta": "Nested Ganga-tiram repo has 4 commits (initial AI Studio scaffold + \"Initialize Mother Ganga Heritage project\", image-path fix, \"Show All Places\" view); ~1045 LOC in src (App.tsx 891 lines) plus book assets. No obvious app work beyond the fork's own commits; a built dist/ exists.",
+      "substantive": true,
+      "evidence": "Outer folder Fork_gangatirtham holds only a stray .claude/ and the nested Ganga-tiram/ project (outer git remote inherited from parent workdir points to BST_Visualiser). Nested Ganga-tiram/.git remote = https://github.com/brajkumardas/Ganga-tiram.git (external, not a milliondreamsblog repo and not in the known-repos list). package.json name \"react-example\" with deps react@19, vite@6, @google/genai, motion, express, tailwindcss@4; README references AI Studio app (ai.studio/apps/...) and GEMINI_API_KEY. book/ contains GANGA TIRAM COVER/INSIDE PDFs + QR.jpeg; src/data.ts (144 lines) holds place data."
+    },
+    {
+      "name": "Gangatirtham",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "GangaTirtham",
+      "category": "web-app",
+      "domain": "spirituality/cultural-heritage",
+      "stack": [
+        "Next.js 15 (App Router, RSC)",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Sanity CMS (embedded Studio)",
+        "styled-components",
+        "Portable Text"
+      ],
+      "oneLiner": "A premium digital cultural archive centred on the river Ganga — a Next.js 15 + embedded Sanity Studio site delivering a river-journey narrative, book/collection archive, FACE GANGA, and a \"sankalp\" donation/pilgrimage flow with a strict locked design system and consent-gated publishing.",
+      "status": "synced",
+      "localDelta": "n/a — working tree clean; local HEAD (a962d08 photography doctrine + sankalp stage work, dated Jul 1) reflects ongoing build with no uncommitted delta beyond build artifacts (.next, build.log, dev.log).",
+      "substantive": true,
+      "evidence": "package.json name \"gangatirtham\" + desc \"a digital cultural archive centred on the river Ganga\"; README title \"Gangatirtham\" (M0/M1 delivered); git remote https://github.com/milliondreamsblog/GangaTirtham.git; dirs app/[locale], components/{journey,sankalp,library,media,place}, sanity/{schemas,actions/gatedPublish}; spec docs ARCHITECTURE.md, DESIGN_SYSTEM.md, CONTENT_DOCTRINE.md, RIVER_JOURNEY.md, BUILD_ROADMAP.md; recent commits on sankalp journeyStage + photography doctrine."
+    },
+    {
+      "category": "web-app",
+      "domain": "spirituality/heritage",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite 6",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Express",
+        "@google/genai",
+        "Python",
+        "Playwright"
+      ],
+      "name": "gangatiramV2",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "gangatiramV2",
+      "oneLiner": "An immersive React/Vite heritage web experience for \"Ganga Tiram\" documenting 75 sacred locations along the 2,525 km Ganga river, with an interactive map, heritage-book checkout, and volunteer/contribution modals; locally augmented with an untracked Python/Playwright agency-outreach scraping toolkit.",
+      "status": "more-advanced-locally",
+      "localDelta": "Large untracked lead-generation layer on top of the committed React site: Python Playwright scrapers (run_scraper.py, scraper_stealth.py, linkedin_search.py, extract_agencies_playwright.py) plus outputs (extracted_agencies.json, final_agency_list.csv ~72KB, google_search_results_ranked.csv ~88KB, linkedin_results.json, two ~50KB agency_research_sheet_v3 markdown files) and modified package.json/lock — none of it committed.",
+      "substantive": true,
+      "evidence": "package.json name \"react-example\" with react 19 + vite + tailwind v4 + motion + @google/genai + express; README title \"Ganga Tiram: 2,525 Kilometers of Heritage\"; src/ has App.tsx, data.ts, main.tsx; git remote origin https://github.com/milliondreamsblog/gangatiramV2.git; recent commits about checkout flow and contribute/volunteer form modals; git status shows ~22 untracked scraper/CSV/JSON/research files plus modified package.json."
+    },
+    {
+      "category": "fullstack-saas",
+      "domain": "fintech",
+      "evidence": "Real project at paytm/ subdir; git remote origin=github.com/milliondreamsblog/QuickPay.git; README \"Build a basic version of PayTM\"; backend/package.json name \"backend\" (express 5, mongoose, jsonwebtoken, zod, cors, dotenv); frontend/package.json name \"frontend\" (react 18, vite, tailwind, react-router-dom, axios); pages Signup/Signin/Dashboard/SendMoney; backend routes userRoute/accountRoute; Dockerfile present. Clean working tree, main in sync with origin/main. Outer payTM/ dir is a stray repo whose remote is the unrelated BST_Visualiser and holds only a trivial {jsonwebtoken} package.json.",
+      "githubRepo": "QuickPay",
+      "name": "QuickPay (PayTM clone)",
+      "readable": true,
+      "onGithub": true,
+      "stack": [
+        "React 18",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "Axios",
+        "Node.js",
+        "Express 5",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Zod",
+        "Docker"
+      ],
+      "oneLiner": "A basic Paytm-clone money-transfer app (MERN): an Express 5 + Mongoose/MongoDB backend with JWT auth and Zod validation exposing /api/v1 user and account routes, and a React + Vite + Tailwind frontend with Signup, Signin, Dashboard, and SendMoney pages plus balance and user-list components.",
+      "status": "synced",
+      "localDelta": "n/a — working tree clean and main is level with origin/main; the only local-only artifact is the stray outer payTM/ git checkout (wrong BST_Visualiser remote + throwaway package.json), not project work.",
+      "substantive": true
+    },
+    {
+      "name": "plany",
+      "readable": false,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "config-misc",
+      "domain": "misc",
+      "stack": [],
+      "oneLiner": "Empty directory with no files, package.json, or README; contains no project content.",
+      "status": "local-only",
+      "localDelta": "Directory is empty (only . and ..); no source, config, or docs present.",
+      "substantive": false,
+      "evidence": "ls -la shows only . and .. entries (total 8). No package.json, no README. The git remote (BST_Visualiser.git) and commit log are inherited from a parent git repo, not from content in this folder. Name resembles known repo \"Planny\" but folder holds nothing."
+    },
+    {
+      "name": "porfolio",
+      "readable": true,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "config-misc",
+      "domain": "misc",
+      "stack": [
+        "npm"
+      ],
+      "oneLiner": "An empty npm scaffold named \"porfolio\" containing only a stub package-lock.json with no package.json, source, or README.",
+      "status": "local-only",
+      "localDelta": "Only a stub package-lock.json (name \"porfolio\", empty packages); no actual project files, source, or dependencies.",
+      "substantive": false,
+      "evidence": "package-lock.json has name \"porfolio\", lockfileVersion 3, empty packages{}; no package.json/README/src; directory shows as untracked (?? ./) in the ambient parent git repo whose remote (BST_Visualiser) and commits belong to that parent, not this dir."
+    },
+    {
+      "name": "PortfolioV2",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "PortfolioV2",
+      "category": "web-app",
+      "domain": "portfolio",
+      "stack": [
+        "Astro 5",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "GSAP",
+        "Cloudflare Workers",
+        "Cloudflare D1",
+        "pnpm"
+      ],
+      "oneLiner": "Personal portfolio site for Akshat Darshi built on Astro 5 SSR with 8 engineer-blog case studies, an animated welcome scene, and a D1-backed visitor card/signature gallery, deployed to Cloudflare Workers.",
+      "status": "synced",
+      "localDelta": "n/a — working tree is clean and recent commits are README/docs tweaks already pushed to origin",
+      "substantive": true,
+      "evidence": "package.json name \"portfolio\" (Astro 5, @astrojs/cloudflare, tailwindcss v4, gsap, wrangler); README titled \"PortfolioV2 — Akshat Darshi\"; git remote origin = github.com/milliondreamsblog/PortfolioV2.git; src/ has components, layouts, lib, pages, styles; wrangler.toml + migrations/ for D1; clean git status; last commits all README/og.png doc updates"
+    },
+    {
+      "name": "ProjectManagement",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "ProjectManger",
+      "category": "monorepo",
+      "domain": "productivity/project-management",
+      "stack": [
+        "Turborepo",
+        "pnpm",
+        "TypeScript",
+        "React 19",
+        "Vite",
+        "Express 4",
+        "Node 20",
+        "MongoDB Atlas",
+        "Expo (React Native)",
+        "Socket.io",
+        "JWT/bcrypt"
+      ],
+      "oneLiner": "A production-grade full-stack MERN project/task management platform (Projects -> Milestones -> Tasks -> Subtasks with three-tier RBAC, audit trails, real-time notifications, Google Calendar sync and dependency-graph analytics), restructured as a Turborepo monorepo with web (React/Vite), API (Express/MongoDB), and mobile (Expo) apps plus shared api-client/types/config packages.",
+      "status": "synced",
+      "localDelta": "n/a - local is clean and even with origin/main (0 ahead / 0 behind)",
+      "substantive": true,
+      "evidence": "Root package.json name 'projectmanager' desc 'Turborepo monorepo: web (React), API (Express), mobile (Expo), and shared packages'; README title 'ProjectManager' MERN badges (React 19, Vite 6, Node 20, Express 4, MongoDB Atlas); apps/{api,web,mobile} + packages/{api-client,types,config} (@pm/*); git remote milliondreamsblog/ProjectManger.git; recent commits all Expo push notifications (mobile); turbo.json, pnpm-workspace.yaml, MONOREPO_MOBILE_PLAN.md present; git 0/0 vs origin/main, clean tree."
+    },
+    {
+      "name": "QRey (orderbyqr)",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "orderbyqr",
+      "category": "web-app",
+      "domain": "restaurant/food-tech",
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "MongoDB/Mongoose",
+        "Tailwind CSS 4",
+        "qrcode",
+        "axios"
+      ],
+      "oneLiner": "An early-stage QR-code restaurant ordering web app: generates per-table QR codes (POST /api/v1/client/tables) that encode a slug-based URL (/t/[slug]) where diners load the table and menu via a client page.",
+      "status": "synced",
+      "localDelta": "Local matches the 3-commit remote (initial CNA -> setup nextjs -> clean up). Home page.tsx is still a stub, Menu model/tables listing referenced but not yet implemented; a .env with MONGODB_URI is present locally but gitignored.",
+      "substantive": true,
+      "evidence": "orderbyqr/package.json name \"orderbyqr\" with next 16.0.3, mongoose 8, qrcode; git remote origin=github.com/ad1tyayadav/orderbyqr.git (not the user's account); commits \"clean up and setup nextjs\", \"Setup nextjs\", \"Initial commit from Create Next App\"; models/table.ts (restaurantId/tableNumber/slug/qrCodeUrl schema); app/api/v1/client/tables route generates QR data URL; app/t/[slug] client page fetches table+menu. Outer QRey repo has 0 commits and no remote."
+    },
+    {
+      "name": "SecretQuery",
+      "readable": true,
+      "onGithub": false,
+      "githubRepo": "",
+      "category": "fullstack-saas",
+      "domain": "spirituality/feedback",
+      "stack": [
+        "Next.js 15 (App Router)",
+        "React 19",
+        "TypeScript",
+        "Tailwind v4",
+        "Drizzle ORM",
+        "Neon Postgres",
+        "PGlite",
+        "Resend",
+        "jose",
+        "zod"
+      ],
+      "oneLiner": "An anonymous feedback + trackable Q&A app for a small trusted ashram team: askers stay anonymous, get a memorable token (e.g. gentle-ganga-27) to retrieve answers at /track, with a PIN-pad admin console and email notifications via Resend.",
+      "status": "local-only",
+      "localDelta": "Fully built Next.js app (landing tabs, /track token flow, /admin PIN-pad console, server actions, email, rate limiting, honeypot, jose signed sessions). The only git remote is a stale mismatched pointer to BST_Visualiser.git with unrelated BST-visualiser commits; no SecretQuery commits exist, so the real project is effectively local-only and unpublished.",
+      "substantive": true,
+      "evidence": "package.json name \"secretquery\" with next@15.5.19, react@19, drizzle-orm, @neondatabase/serverless, @electric-sql/pglite, resend, jose, zod; README titled \"SecretQuery\" describing anonymous feedback + memorable-token Q&A for \"you + Premharinam Prabhuji\"; src/ has app/{admin/login,track/[token]}, components (pin-pad, query-form, feedback-form, token-display), lib (auth, email, ratelimit, token, validation), middleware.ts; git remote=milliondreamsblog/BST_Visualiser.git and last commits (\"made ui glass morph\", \"implemented BST visualiser using React.js\") are unrelated to this project."
+    },
+    {
+      "category": "fullstack-saas",
+      "domain": "legal-tech / e-signature",
+      "evidence": "README title \"SignDoc — A digital-signature micro-SaaS\"; git remote https://github.com/milliondreamsblog/SignDoc.git; two workspaces: app/ (Vite+React PoC, package name \"app\") and web/ (Next.js 16 real app, package name \"web\"); web deps better-auth, drizzle-orm, next 16.2.7, pdf-lib, pdfjs-dist, react-pdf, react-rnd, signature_pad; scripts for opennextjs-cloudflare deploy, wrangler D1 migrations; API routes for documents, templates, signers, guest signing, signatures; drizzle migrations 0000-0002; clean working tree, 100 commits, last commit a97ecaf \"docs: add MIT LICENSE\".",
+      "githubRepo": "SignDoc",
+      "name": "SignDoc",
+      "readable": true,
+      "onGithub": true,
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Cloudflare Workers (OpenNext)",
+        "Cloudflare D1",
+        "Cloudflare R2",
+        "Drizzle ORM",
+        "better-auth",
+        "pdf-lib",
+        "pdfjs-dist / react-pdf",
+        "signature_pad",
+        "Tailwind CSS 4",
+        "Vite (PoC)"
+      ],
+      "oneLiner": "A digital-signature micro-SaaS where users upload a PDF, place a signature, and route it for self-sign, multi-party, or guest/token-based signing — replacing the print-sign-scan-email flow.",
+      "status": "synced",
+      "localDelta": "n/a — working tree is clean (no uncommitted changes) and all work is committed to the SignDoc remote; local artifacts (.next, .wrangler, node_modules) are build/dev-only and gitignored.",
+      "substantive": true
+    },
+    {
+      "name": "Tasky",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "Tasky",
+      "category": "fullstack-saas",
+      "domain": "productivity",
+      "stack": [
+        "React 18",
+        "Vite",
+        "TanStack Query",
+        "React Router v7",
+        "Tailwind CSS",
+        "NestJS",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "bcrypt"
+      ],
+      "oneLiner": "A full-stack Kanban task manager (frontend \"tasktrek\" React/Vite + backend \"tasky-api\" NestJS/MongoDB) with drag-and-drop task boards, JWT cookie auth, and role-based access control (admin/user).",
+      "status": "more-advanced-locally",
+      "localDelta": "Working tree has an unresolved git merge conflict in README.md (status \"AA\", two conflict markers present) plus built artifacts (dist/) and installed node_modules; local state is mid-merge and not equivalent to the clean GitHub HEAD (last commit 3d27ce6). Contains a .env file locally.",
+      "substantive": true,
+      "evidence": "Frontend package.json name \"tasktrek\" (React 18, Vite, @tanstack/react-query, react-router-dom v7, tailwindcss, lucide-react); backend/package.json name \"tasky-api\" desc \"Tasky API (NestJS + MongoDB)\" (@nestjs/*, mongoose, @nestjs/jwt, bcrypt, cookie-parser); README title \"# Tasky\" describing Kanban board with RBAC; git remote origin https://github.com/milliondreamsblog/Tasky.git; commits incl \"added backend\", \"feat: initialize project structure with auth pages\"; git status shows unmerged README.md (AA)."
+    },
+    {
+      "name": "WhatsApp_review_System",
+      "readable": true,
+      "onGithub": true,
+      "githubRepo": "WhatsApp_review_System",
+      "category": "fullstack-saas",
+      "domain": "productivity/customer-feedback",
+      "stack": [
+        "FastAPI",
+        "Python",
+        "Twilio",
+        "Supabase (PostgreSQL)",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Recharts",
+        "TextBlob"
+      ],
+      "oneLiner": "A full-stack app that collects product reviews through a stateful WhatsApp bot (Twilio + FastAPI webhook), stores them in Supabase, runs sentiment analysis with TextBlob, and displays them in a React/Tailwind dashboard with analytics charts.",
+      "status": "synced",
+      "localDelta": "n/a",
+      "substantive": true,
+      "evidence": "README title 'WhatsApp Product Review Collector'; actual project lives in nested subfolder WhatsAppReview/ whose git remote is github.com/milliondreamsblog/WhatsApp_review_System.git (the parent Whatapp_review/ dir misleadingly reports the BST_Visualiser remote). package.json deps: @supabase/supabase-js, react, recharts, lucide-react; backend/requirements.txt: fastapi, uvicorn, supabase, twilio, python-dotenv; backend/main.py uses Twilio MessagingResponse + TextBlob sentiment; src/components: Analytics, Reviews, ReviewCard, Sidebar, Header. Clean working tree, last commit a merge on main."
+    }
+  ],
+  "localScan": {
+    "generatedAt": "2026-07-02",
+    "base": "FinalYearProject/",
+    "dirsAnalyzed": 25,
+    "localOnlySubstantive": [
+      "content-engine (Cadence marketing site)",
+      "SecretQuery"
+    ],
+    "moreAdvancedLocally": [
+      "ContentGenerationAI (PersonaVoiceAgent)",
+      "bricx (tone-app / BrandVoiceAgent)",
+      "Elvyn Chess",
+      "gangatiramV2",
+      "Tasky"
+    ]
+  }
+}
