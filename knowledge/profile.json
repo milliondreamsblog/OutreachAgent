@@ -1,0 +1,189 @@
+{
+  "name": "Akshat Darshi",
+  "pronunciation": "/ˈəkʃət ˈdɑːrʃi/",
+  "headline": "Software engineer delivering production-grade SaaS platforms and GenAI systems, with backend-heavy full-stack expertise",
+  "location": "Bengaluru, Karnataka, India (from Kanpur). Open to Gurugram +4, remote/hybrid/on-site.",
+  "email": "akshatsan23@gmail.com",
+  "links": {
+    "portfolio": "https://milliondreams.vercel.app",
+    "github": "https://github.com/milliondreamsblog",
+    "linkedin": "https://www.linkedin.com/in/akshatdarshi",
+    "x": "https://x.com/darshi_akshat",
+    "substack": "https://substack.com/@akshatdarshi",
+    "codolio": "https://codolio.com/profile/milliondreamsblog"
+  },
+  "lookingFor": "Currently in Bricx's Founder's Office but marked Open-to-Work (recruiters only). Wants strong full-time / high-leverage roles: backend-heavy full-stack and GenAI/AI-agent engineering. AI, dev-tools, climate-tech, fintech startups. Locations: Gurugram +4, remote/hybrid/on-site.",
+  "currentRole": {
+    "title": "Founder's Office",
+    "company": "Bricx",
+    "location": "Remote",
+    "start": "2026-06",
+    "note": "Current per logged-in LinkedIn (Jun 2026-present). Portfolio still lists Tracks & Towers as current; that role ended Jun 2026."
+  },
+  "experience": [
+    {
+      "company": "Bricx",
+      "title": "Founder's Office",
+      "period": "Jun 2026 – Present",
+      "location": "Remote",
+      "highlights": [
+        "AI-leverage / Founder's Office role (joined out of a Founder's-Office take-home)."
+      ]
+    },
+    {
+      "company": "Tracks & Towers Infratech",
+      "title": "Software Engineer",
+      "period": "Jan 2026 – Jun 2026",
+      "location": "Hyderabad",
+      "highlights": [
+        "Architected internal ops platform ('BuildInfra') for a $2B real-estate portfolio",
+        "Modular backend services + React Native app; ERP/HRMS platform serving 1,000+ users (scaled from 120+)",
+        "Background job system generating 700+ payroll PDFs/month (Puppeteer + Resend)",
+        "Real-time approval/status workflows; ~40% less coordination delay"
+      ]
+    },
+    {
+      "company": "ClimAgro Analytics (IIT Kanpur)",
+      "title": "Full-Stack Developer (internship → part-time)",
+      "period": "Apr 2025 – Jan 2026",
+      "location": "IIT Kanpur",
+      "highlights": [
+        "Climate-risk dashboards (React/Redux/Material-UI) + Node/Express + Java/Spring Boot APIs over MongoDB + PostgreSQL",
+        "Monolith → microservices handling 10,000+ daily API requests; Docker + GitHub Actions CI/CD on AWS",
+        "-40% dashboard load, JWT auth across 3 modules, data-viz widget +25% engagement, satellite-imagery crop-risk AI",
+        "Portfolio also frames this as ML-backed scoring across 50+ regions"
+      ]
+    },
+    {
+      "company": "Blu Parrot",
+      "title": "Full Stack Engineer",
+      "period": "Jul 2025 – Sep 2025",
+      "location": "Gurugram (on-site)",
+      "highlights": [
+        "AI-agent platform: Next.js/TS UIs, Node.js GraphQL + REST APIs integrating AI/ML services, PostgreSQL/MongoDB, Docker/CI-CD/AWS",
+        "Not present on his portfolio or GitHub"
+      ]
+    },
+    {
+      "company": "MANIT (Maulana Azad NIT), Bhopal",
+      "title": "ML Research Intern",
+      "period": "May 2024 – Jul 2024",
+      "location": "Remote",
+      "highlights": [
+        "Improved deep-CNN inference latency by 40%; refactored pipelines saving ~$50,000/year compute",
+        "Presented Traffic Sign Recognition work at IEEE GIEST-2024"
+      ]
+    }
+  ],
+  "education": {
+    "institution": "UIET, CSJM University",
+    "degree": "B.Tech Computer Science (AI specialization)",
+    "period": "Oct 2022 – Oct 2026"
+  },
+  "publications": [
+    {
+      "title": "Optimized Traffic Sign Recognition using Transfer Learning and Deep Convolutional Neural Networks",
+      "venue": "IEEE (IEEE GIEST)",
+      "year": "2024",
+      "link": "https://www.researchgate.net/publication/390783919_Traffic_Sign_Recognition_using_Transfer_Learning_and_Deep_Convolutional_Neural_Networks"
+    }
+  ],
+  "awards": [
+    "E-Yantra (IIT Bombay) — Top 5%, rank 73/1475 (national robotics)",
+    "CSJM Innovation Robotics Contest — 2nd/3rd place",
+    "Women Innovation — 3rd place"
+  ],
+  "proofStats": {
+    "portfolioValueSupported": "$2B (scaled from $1B+ in early 2026)",
+    "usersServed": "1,000+ users (scaled from 120+ in early 2026)",
+    "payrollPdfsPerMonth": "700+",
+    "coordinationDelayReduction": "40%",
+    "climateRegions": "50+",
+    "cnnLatencyImprovement": "40%",
+    "computeSavedPerYear": "$50,000",
+    "githubContributionsPastYear": 2220,
+    "dsaCpProblemsSolved": 616,
+    "leetcodeRating": "1467 (max 1552)",
+    "codechefRating": "1212",
+    "maxDsaStreakDays": 121
+  },
+  "skills": {
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "Go"
+    ],
+    "frontend": [
+      "React",
+      "Next.js",
+      "Tailwind",
+      "Redux",
+      "Framer Motion",
+      "React Native",
+      "Three.js/R3F",
+      "Astro"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "Spring Boot",
+      "Golang",
+      "REST APIs"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Drizzle"
+    ],
+    "aiml": [
+      "LangChain",
+      "Anthropic/Claude",
+      "PyTorch",
+      "TensorFlow",
+      "Transformers",
+      "Transfer Learning",
+      "CNNs"
+    ],
+    "devops": [
+      "Docker",
+      "AWS",
+      "Vercel",
+      "Cloudflare",
+      "CI/CD"
+    ],
+    "integrations": [
+      "Razorpay",
+      "Puppeteer",
+      "Resend"
+    ]
+  },
+  "voice": {
+    "summary": "Confessional, self-critical, no-fluff. Short sentences and deliberate fragments for punch. Teaches through concrete failure with real numbers and before/after code. Plain, warm, direct; no corporate hype, no em-dash crutch.",
+    "primaryWritingChannel": "Substack (@akshatdarshi)",
+    "bestSample": "knowledge/sources/blog-ddos-lesson.md"
+  },
+  "scrapeStatus": {
+    "captured": [
+      "portfolio",
+      "github (72 repos via API)",
+      "blog/substack (2 essays)",
+      "codolio",
+      "x profile+bio+posts (logged-in)",
+      "linkedin profile+experience+posts (logged-in)",
+      "local FinalYearProject scan"
+    ],
+    "blocked": {},
+    "date": "2026-07-02",
+    "note": "LinkedIn & X fully captured via logged-in Chrome. LinkedIn supersedes portfolio for current role/location."
+  },
+  "tagline": "building, slowly. one breath at a time.",
+  "pronouns": "He/Him",
+  "linkedin": {
+    "followers": 2420,
+    "connections": "500+",
+    "openToWork": "recruiters only — Gurugram +4, on-site/hybrid/remote"
+  }
+}
