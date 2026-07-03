@@ -16,10 +16,16 @@ export interface Draft {
   id: string;
   angle: string; // the personalization hook the message leans on
   subject: string; // used for email; empty for DMs
-  message: string;
+  message: string; // the editable/final text (what actually gets sent)
   model: string;
   createdAt: string;
+  originalMessage?: string; // snapshot as generated, before any human edit — edit distance lives here
+  grounded?: boolean; // claim-verification result from the workflow engine
+  verificationNotes?: string; // one-line audit note from the verifier
 }
+
+export const REPLY_SENTIMENTS = ["positive", "neutral", "negative"] as const;
+export type ReplySentiment = (typeof REPLY_SENTIMENTS)[number];
 
 export interface Lead {
   id: string;
@@ -31,8 +37,22 @@ export interface Lead {
   context: string; // raw notes: what they build, recent posts, why reach out
   status: Status;
   drafts: Draft[]; // history; latest is the last element
+  nextActionAt?: string; // ISO; follow-up due date, set when the lead is marked sent
+  replyText?: string; // pasted reply, verbatim
+  replySentiment?: ReplySentiment;
   createdAt: string;
   updatedAt: string;
+}
+
+// Days after sending before a follow-up is due.
+export const FOLLOW_UP_DAYS = 4;
+
+export function followUpDue(lead: Lead, now: Date = new Date()): boolean {
+  return (
+    lead.status === "sent" &&
+    Boolean(lead.nextActionAt) &&
+    new Date(lead.nextActionAt as string).getTime() <= now.getTime()
+  );
 }
 
 export interface VoiceProfile {
