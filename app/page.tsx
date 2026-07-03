@@ -1,10 +1,74 @@
 import Link from "next/link";
-import { ArrowRight, Plus, Sparkles, UserCircle } from "lucide-react";
+import {
+  ArrowRight,
+  Clock,
+  Plus,
+  Send,
+  Sparkles,
+  UserCircle,
+  Eye,
+} from "lucide-react";
 import { getLeads, getProfile } from "@/lib/store";
-import { STATUSES, profileIsReady, latestDraft } from "@/lib/types";
+import {
+  STATUSES,
+  type Lead,
+  followUpDue,
+  profileIsReady,
+  latestDraft,
+} from "@/lib/types";
 import { STATUS_META, StatusBadge, CHANNEL_META } from "@/components/meta";
 
 export const dynamic = "force-dynamic";
+
+function QueueColumn({
+  title,
+  icon,
+  leads,
+  emptyHint,
+  accent,
+}: {
+  title: string;
+  icon: React.ReactNode;
+  leads: Lead[];
+  emptyHint: string;
+  accent: string;
+}) {
+  return (
+    <div className="card p-4">
+      <div className="mb-3 flex items-center justify-between">
+        <span className={`flex items-center gap-1.5 text-xs font-medium ${accent}`}>
+          {icon}
+          {title}
+        </span>
+        <span className="text-sm font-semibold tabular-nums">{leads.length}</span>
+      </div>
+      {leads.length === 0 ? (
+        <p className="text-xs text-subtle">{emptyHint}</p>
+      ) : (
+        <ul className="space-y-1.5">
+          {leads.slice(0, 4).map((l) => (
+            <li key={l.id}>
+              <Link
+                href="/leads"
+                className="block truncate rounded-lg bg-surface-2/60 px-2.5 py-1.5 text-sm transition-colors hover:bg-surface-2"
+              >
+                {l.name || "Untitled lead"}
+                {l.company && (
+                  <span className="text-xs text-muted"> · {l.company}</span>
+                )}
+              </Link>
+            </li>
+          ))}
+          {leads.length > 4 && (
+            <li className="px-2.5 text-xs text-subtle">
+              +{leads.length - 4} more
+            </li>
+          )}
+        </ul>
+      )}
+    </div>
+  );
+}
 
 export default async function Dashboard() {
   const [leads, profile] = await Promise.all([getLeads(), getProfile()]);
@@ -18,6 +82,13 @@ export default async function Dashboard() {
     .map((s) => ({ s, n: counts[s] }));
 
   const recent = leads.slice(0, 5);
+
+  // today queue
+  const now = new Date();
+  const toReview = leads.filter((l) => l.status === "drafted");
+  const toSend = leads.filter((l) => l.status === "approved");
+  const followUps = leads.filter((l) => followUpDue(l, now));
+  const hasQueue = toReview.length + toSend.length + followUps.length > 0;
 
   return (
     <div className="space-y-10">
@@ -66,6 +137,36 @@ export default async function Dashboard() {
           — background and what you&apos;re looking for. Every draft is written
           from it.
         </div>
+      )}
+
+      {/* today queue */}
+      {hasQueue && (
+        <section>
+          <h2 className="mb-3 text-sm font-medium text-muted">Today</h2>
+          <div className="grid gap-3 sm:grid-cols-3">
+            <QueueColumn
+              title="Send today"
+              icon={<Send className="size-3.5" />}
+              leads={toSend}
+              emptyHint="Nothing approved and waiting."
+              accent="text-emerald-400"
+            />
+            <QueueColumn
+              title="Follow-ups due"
+              icon={<Clock className="size-3.5" />}
+              leads={followUps}
+              emptyHint="No follow-ups due — inbox zero."
+              accent="text-amber-400"
+            />
+            <QueueColumn
+              title="Review drafts"
+              icon={<Eye className="size-3.5" />}
+              leads={toReview}
+              emptyHint="No drafts waiting for review."
+              accent="text-accent"
+            />
+          </div>
+        </section>
       )}
 
       {/* pipeline */}
