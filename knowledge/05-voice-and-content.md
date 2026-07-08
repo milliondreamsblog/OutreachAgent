@@ -33,7 +33,20 @@ His portfolio copy shows a third texture worth borrowing for shorter posts: **lo
 
 ---
 
-## Content Pillars
+## Content Pillars — ACTIVE STRATEGY (decided 2026-07-03)
+
+Three pillars + one thread, chosen with `08-linkedin-playbook.md` (write for your own tribe about your own pain; the goal audience is *people who can hire him into a startup*). The old 8-pillar list below is demoted to a **material bank** that feeds these.
+
+- **Pillar A — Inside a founder's office (marketing × AI).** Real-time building-in-public from Bricx: wiring the marketing dashboard to real data for $0.04/month, AI agents for growth work, what a founder's office actually does. Audience: startup founders and eng leads — the people who hire. This is the lead machine.
+- **Pillar B — Production scars.** Confessions with stakes from real systems: the self-DDoS, the $50k compute find, Overture's anti-fabrication problem, BuildInfra war stories, Elvyn Chess founder-journey moments. Format rule: a "learning" qualifies only if something broke, cost money, or embarrassed him — otherwise it's a tutorial, and tutorials are banned.
+- **Pillar C — Takes with receipts.** Commentary on AI/dev tooling ONLY after hands-on use ("everyone still says the X API costs $200/mo — I automated our metrics for pennies"). Build-to-news, never react-to-news. Demonstrates hireable skill, not just opinions.
+- **Thread — the monk lens (~1 in 6 posts).** ISKCON-trained perspective braided through: ego and debugging, detachment during the job hunt, monastic discipline and deep work. Lives permanently in the headline/identity ("trained monk who ships production AI agents"); never preachy, never a separate content stream on LinkedIn.
+
+**Validation loop (pillars are discovered, not declared):** run 4–6 weeks; when a post hits ~5× normal engagement, re-attack the same topic from a new angle within a week; two hits = confirmed pillar. What never hits gets demoted to garnish.
+
+**Explicitly NOT pillars:** Docker/how-to tutorials (mainstream noise), LeetCode/DSA content (credibility garnish inside hooks only — its audience can't hire him), news reaction without receipts, and any "open to work" posting — the funnel is silent (playbook §5).
+
+### Material bank (formerly the 8 pillar hypotheses — feed Pillars A/B/C from these)
 
 1. **Backend-heavy production full-stack.** His stated identity ("production-grade SaaS platforms... backend-heavy full-stack") is backed by shipped systems: BuildInfra (modular Go/Next.js backend for a $1B+ real-estate portfolio, 120+ users) and a real-time approval/status system that cut coordination delays 40%.
 2. **Shipping GenAI / AI agents — mostly solo.** A deep bench of agent products: Cadence (content intelligence engine), a voice-mining content engine, a 19-rule brand-voice critic, CMO_agent, ResumeAI, Talk2PDF (RAG, 500+ weekly users), and Contract-Risk.ai — credible, hands-on GenAI shipping.
