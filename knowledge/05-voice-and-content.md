@@ -66,7 +66,7 @@ His portfolio copy shows a third texture worth borrowing for shorter posts: **lo
 ## Target Audiences
 
 - **Founders and engineering leaders at AI, dev-tools, climate-tech, and fintech startups** — the exact segments he wants to work in. The "solo builder who ships production systems with real metrics" posts are aimed here.
-- **Hiring managers and technical recruiters for high-leverage / backend-heavy full-stack and GenAI-agent roles**, as he approaches his Oct 2026 graduation and looks beyond his current role at Tracks & Towers Infratech.
+- **Hiring managers and technical recruiters for high-leverage / backend-heavy full-stack and GenAI-agent roles** — he has graduated (convocation Jul 9, 2026) and is hunting now, looking for a full-time startup role beyond his Founder's Office stint at Bricx.
 - **The GenAI / AI-agent builder community (indie hackers, applied-AI engineers)** — peers who validate credibility and expand his network; the agent-shipping and anti-fabrication posts land here.
 - **Fellow systems/security-curious engineers** — a smaller but high-signal audience reached through his low-level reading-in-public and networking-R&D content.
 - **Students and early-career engineers in India** — an audience-building base reached via DSA, competitive programming, robotics/E-Yantra, and the "learning through owning failure" posts (aligned with the mentorship-and-fast-learning reputation his recommendations describe).

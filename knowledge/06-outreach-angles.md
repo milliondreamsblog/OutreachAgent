@@ -1,19 +1,19 @@
 # Outreach Positioning & Angles
 
-Positioning and messaging kit for **Akshat Darshi**. Goal: land strong full-time / high-leverage engineering roles, backend-heavy full-stack plus GenAI/AI-agent work. Currently Software Engineer at Tracks & Towers Infratech (Hyderabad), final-year B.Tech CSE (AI specialization), graduating Oct 2026.
+Positioning and messaging kit for **Akshat Darshi**. Goal: land strong full-time / high-leverage engineering roles, backend-heavy full-stack plus GenAI/AI-agent work. Currently Founder's Office @ Bricx (marketing × AI, remote); previously Software Engineer at Tracks & Towers Infratech (Hyderabad). B.Tech CSE (AI specialization), graduated 2026 (convocation Jul 9).
 
 ---
 
 ## Positioning One-Liners
 
 **Short (bio-length):**
-Backend-heavy full-stack and GenAI engineer building production-grade SaaS. Currently building the internal operations platform behind a $2B real-estate portfolio at Tracks & Towers Infratech. Final-year CSE (AI), graduating Oct 2026.
+Backend-heavy full-stack and GenAI engineer building production-grade SaaS. Built the internal operations platform behind a $2B real-estate portfolio at Tracks & Towers Infratech; now in the Founder's Office at Bricx (marketing × AI). B.Tech CSE (AI), Class of 2026.
 
 **Medium:**
-I'm a backend-heavy full-stack and GenAI engineer, final-year B.Tech CSE (AI specialization) graduating Oct 2026, currently a Software Engineer at Tracks & Towers Infratech in Hyderabad. I architect the internal operations platform for a $2B real-estate portfolio: modular Go and Next.js backend services, a React Native app used by 1,000+ users, and a Puppeteer background-job system generating 700+ payroll PDFs a month. Before that I shipped ML-backed climate-risk dashboards across 50+ regions at ClimAgro Analytics and co-published traffic-sign recognition work with IEEE.
+I'm a backend-heavy full-stack and GenAI engineer — B.Tech CSE (AI specialization), Class of 2026 — currently in the Founder's Office at Bricx. At Tracks & Towers Infratech I architected the internal operations platform for a $2B real-estate portfolio: modular Go and Next.js backend services, a React Native app used by 1,000+ users, and a Puppeteer background-job system generating 700+ payroll PDFs a month. Before that I shipped ML-backed climate-risk dashboards across 50+ regions at ClimAgro Analytics and co-published traffic-sign recognition work with IEEE.
 
 **2-sentence version:**
-I'm a backend-heavy full-stack and GenAI engineer currently building the internal operations platform behind a $2B real-estate portfolio at Tracks & Towers Infratech, with a React Native app in the hands of 1,000+ users and a background-job system producing 700+ payroll PDFs a month. Earlier I shipped ML-backed climate-risk dashboards across 50+ regions, cut deep-CNN inference latency by 40% during an IEEE-published research internship, and I've logged 2,220 GitHub contributions in the last year.
+I'm a backend-heavy full-stack and GenAI engineer who built the internal operations platform behind a $2B real-estate portfolio at Tracks & Towers Infratech, with a React Native app in the hands of 1,000+ users and a background-job system producing 700+ payroll PDFs a month. Earlier I shipped ML-backed climate-risk dashboards across 50+ regions, cut deep-CNN inference latency by 40% during an IEEE-published research internship, and I've logged 2,220 GitHub contributions in the last year.
 
 ---
 
@@ -46,7 +46,7 @@ Templates matched to recipient type. Each names the hook to lean on and the exac
 **Hook:** GenAI shipped to production, not demos.
 **Proof to cite:** Cadence content-intelligence engine (live), Talk2PDF RAG with pluggable LLM and vector backends (500+ weekly users), ResumeAI (98% parser accuracy, 40% faster LLM responses). Stack: LangChain, Anthropic, Next.js.
 
-> Hi [Name], I've been following [company / product]. I build GenAI systems that actually run in production, not just prototypes: a content-intelligence engine (Cadence), a RAG document-Q&A service with pluggable LLM and vector backends serving 500+ weekly users, and a resume optimizer hitting 98% parser accuracy. I'm a backend-heavy full-stack engineer graduating Oct 2026 and looking for high-leverage GenAI work. Would love to show you what I've shipped.
+> Hi [Name], I've been following [company / product]. I build GenAI systems that actually run in production, not just prototypes: a content-intelligence engine (Cadence), a RAG document-Q&A service with pluggable LLM and vector backends serving 500+ weekly users, and a resume optimizer hitting 98% parser accuracy. I'm a backend-heavy full-stack engineer — 2026 grad, currently in the Founder's Office at an AI startup — looking for high-leverage GenAI work. Would love to show you what I've shipped.
 
 ### 2. Dev-tools company
 **Hook:** low-level and systems depth plus backend rigor, and a habit of writing about how systems really break.
@@ -76,7 +76,7 @@ Templates matched to recipient type. Each names the hook to lean on and the exac
 **Hook:** can own the entire stack solo, from backend to mobile to payments to deploy, with product instinct.
 **Proof to cite:** BuildInfra built full stack (Go/Next.js backend, React Native app, AWS) supporting a $2B portfolio and 1,000+ users; a long list of independently shipped, live products; and product reading (The Lean Startup, Zero to One, Hooked).
 
-> Hi [Name], if you need one engineer who can take an idea from backend to mobile app to payments to production, that's what I do. I built the internal ops platform for a $2B real-estate portfolio solo across Go, Next.js, React Native and AWS, on a platform serving 1,000+ users, and I've independently shipped and deployed a dozen more live products. I think in products, not just tickets. I'm graduating Oct 2026 and looking for high-leverage work. Worth a conversation?
+> Hi [Name], if you need one engineer who can take an idea from backend to mobile app to payments to production, that's what I do. I built the internal ops platform for a $2B real-estate portfolio solo across Go, Next.js, React Native and AWS, on a platform serving 1,000+ users, and I've independently shipped and deployed a dozen more live products. I think in products, not just tickets. I graduated in 2026 and I'm looking for high-leverage work. Worth a conversation?
 
 ---
 
@@ -84,7 +84,7 @@ Templates matched to recipient type. Each names the hook to lean on and the exac
 
 The short list of facts that build the most trust fastest:
 
-- **Currently Software Engineer at Tracks & Towers Infratech** (Hyderabad), building the internal ops platform for a **$2B real-estate portfolio**.
+- **Founder's Office @ Bricx** (marketing × AI, remote); previously **Software Engineer at Tracks & Towers Infratech** (Hyderabad), where he built the internal ops platform for a **$2B real-estate portfolio**.
 - **IEEE-published (2024, GIEST):** transfer-learning / deep-CNN traffic-sign recognition.
 - **E-Yantra, IIT Bombay:** Top 5%, ranked **73 / 1,475** nationally.
 - **Real users on real products:** 120+ on BuildInfra, 50+ restaurants on Bawarchie, 500+ weekly on Talk2PDF, 30,000+ visits and ₹100,000+ processed on RoboRumble 3.0.

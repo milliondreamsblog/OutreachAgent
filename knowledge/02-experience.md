@@ -32,7 +32,7 @@ Based in **Bengaluru**. Currently **Founder's Office @ Bricx** (Full-time, Remot
 - Presented the Traffic Sign Recognition work at **IEEE GIEST-2024**.
 
 ## Education
-**University Institute of Engineering & Technology (UIET), CSJM University** — B.Tech, Computer Science (**AI specialization**) · Oct 2022 – Oct 2026 (final year).
+**University Institute of Engineering & Technology (UIET), CSJM University** — B.Tech, Computer Science (**AI specialization**) · Oct 2022 – 2026 · **completed — convocation Jul 9, 2026**.
 
 ## Publications
 - **"Traffic Sign Recognition using Transfer Learning and Deep Convolutional Neural Networks"** — 2024 IEEE 1st Intl. Conf. on Green Industrial Electronics and Sustainable Technologies (**GIEST**). DOI: `10.1109/GIEST62955.2024.10960178`.

@@ -2,12 +2,12 @@
 
 **One-liner:** A software engineer delivering production-grade SaaS platforms and GenAI systems, with backend-heavy full-stack expertise.
 
-**Expanded:** Final-year B.Tech CS (AI) student who already ships real, revenue- and user-facing systems — enterprise ops platforms, GenAI content engines, payment-backed products — with Agile workflows, CI/CD, and AWS. Backend + ML depth (Golang, Spring Boot, transformers) sits under the full-stack surface. Curious about low-level systems and security; grinds DSA; came up through robotics.
+**Expanded:** B.Tech CS (AI) graduate (2026) who already ships real, revenue- and user-facing systems — enterprise ops platforms, GenAI content engines, payment-backed products — with Agile workflows, CI/CD, and AWS. Backend + ML depth (Golang, Spring Boot, transformers) sits under the full-stack surface. Curious about low-level systems and security; grinds DSA; came up through robotics.
 
 ## Snapshot
 - **Role today:** Founder's Office @ **Bricx** (Remote, Jun 2026–present). Prior: Software Engineer @ Tracks & Towers (built BuildEnfra, $2B portfolio, Jan–Jun 2026), ClimAgro (IIT Kanpur), Blu Parrot (AI-agent platform). Based in **Bengaluru**.
 - **Personal tagline:** *"building, slowly. one breath at a time."*
-- **Studying:** B.Tech CSE (AI specialization), UIET / CSJM University, graduating Oct 2026.
+- **Education:** B.Tech CSE (AI specialization), UIET / CSJM University — **graduated; convocation Jul 9, 2026**.
 - **Best-known builds:** BuildEnfra (construction ERP/HRMS, $2B portfolio, 1,000+ users), Cadence (content-intelligence GenAI engine), Bawarchie (QR restaurant ordering + payments).
 - **Proof:** IEEE publication (2024); E-Yantra IIT Bombay top 5% (73/1475); 2,220 GitHub contributions/yr; 616 DSA/CP problems (121-day streak).
 - **Writing:** Substack essayist (`@akshatdarshi`) — technical post-mortems in a confessional, no-fluff voice.
