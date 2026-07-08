@@ -17,6 +17,8 @@ Built 2026-07-02 by scraping his public footprint. This is the single source of 
 | `05-voice-and-content.md` | **Voice & content engine** — his two writing registers, do's/don'ts, 8 content pillars, 10 ready post hooks, target audiences | Writing posts |
 | `06-outreach-angles.md` | **Outreach kit** — positioning one-liners, proof points, 6 recipient-typed message templates, credibility anchors | Cold outreach |
 | `07-local-projects.md` | **Local projects beyond GitHub** — local-only builds (SecretQuery, Cadence marketing site) + where the local copy is ahead of the remote + full local↔GitHub dir map | Unpublished / on-disk work |
+| `08-linkedin-playbook.md` | **LinkedIn growth playbook** — Adam Robinson's talk distilled & calibrated for Akshat: prolific-zone loop, hook checklist, connect-first 60-day warm-up funnel, fact-patterning, integration checklist for Overture | Content strategy + pipeline design |
+| `09-post-queue.md` | **Launch fortnight queue (Jul 9–22, 2026)** — 6 post briefs w/ ready hooks (convocation opener → scars → receipts), pre-launch checklist, engagement-logging spec for the pillar validation loop | What to post next |
 | `profile.json` | Machine-readable identity/experience/skills/proof-stats | Programmatic use by Overture/agents |
 | `projects.json` | Machine-readable: 55 categorized repos + 10 flagship w/ metrics + language histogram + `localProjects` (25 local dirs) | Programmatic project lookup |
 | `overture-voice-profile.json` | Drop-in `VoiceProfile` (matches `lib/types.ts`) — ready to paste into the `/profile` form or seed `data/db.json` | Wire the KB into Overture |
